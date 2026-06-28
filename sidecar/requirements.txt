@@ -1,0 +1,18 @@
+# Python sidecar dependencies.
+#
+# ⚠ bpy is the Blender Python module (~1 GB) and MUST match your Python version.
+#   Blender 4.2 LTS ships a wheel built for CPython 3.11 — so use Python 3.11.x.
+#   Pin BOTH together; a mismatch is the #1 install failure (PLAN §4).
+#   If `pip install bpy==4.2` cannot find a wheel for your interpreter, install
+#   Python 3.11 and recreate the venv with it.
+bpy==4.2          # Blender as a module — provides the cloth solver
+
+numpy>=1.26
+scipy>=1.11
+trimesh>=4.0      # scan + garment mesh IO, signed distance, glTF export
+rtree>=1.1        # spatial index used by trimesh signed-distance queries
+triangle>=20230923  # constrained Delaunay panel meshing
+websockets>=12.0  # local sidecar service
+
+# Optional — better scan cleanup (hole fill / smoothing). Falls back gracefully.
+# open3d>=0.18
