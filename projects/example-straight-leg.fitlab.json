@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "measurements": {
+    "waist_mm": 820,
+    "hip_mm": 1000,
+    "thigh_mm": 580,
+    "outseam_mm": 1050,
+    "inseam_mm": 780,
+    "rise_mm": 270,
+    "ankle_mm": 380,
+    "ease_mm": 40
+  },
+  "panels": [
+    {
+      "id": "front_right",
+      "outline_mm": [[0, 0], [215, 0], [260, -135], [155, -270], [105, -1050], [42, -1050], [69.75, -270]],
+      "location": [0.0, 0.14, 0.0],
+      "rotation_euler": [0, 0, 0],
+      "pre_bend": 0.16,
+      "pin_group": []
+    },
+    {
+      "id": "back_right",
+      "outline_mm": [[0, 0], [225.75, 0], [273, -135], [170.5, -270], [110.25, -1050], [44.1, -1050], [85.25, -283.5]],
+      "location": [0.0, -0.14, 0.0],
+      "rotation_euler": [0, 0, 3.14159265],
+      "pre_bend": 0.16,
+      "pin_group": []
+    },
+    {
+      "id": "waistband",
+      "outline_mm": [[0, 0], [860, 0], [860, 40], [0, 40]],
+      "location": [0.0, 0.0, 0.29],
+      "rotation_euler": [0, 0, 0],
+      "pre_bend": 0.1369,
+      "pin_group": [2, 3]
+    }
+  ],
+  "seams": [
+    { "panel_a": "front_right", "edge_a": [1, 4], "panel_b": "back_right", "edge_b": [1, 4], "flip": true },
+    { "panel_a": "front_right", "edge_a": [5, 6], "panel_b": "back_right", "edge_b": [5, 6], "flip": true },
+    { "panel_a": "waistband", "edge_a": [0, 1], "panel_b": "front_right", "edge_b": [0, 1], "flip": false }
+  ],
+  "fabric": {
+    "mass": 0.32,
+    "tension_stiffness": 18.0,
+    "bending_stiffness": 0.8,
+    "shear_stiffness": 6.0,
+    "air_damping": 1.0
+  },
+  "sim": {
+    "frames": 60,
+    "gravity_ramp_end": 20,
+    "quality": 10,
+    "collision_quality": 4,
+    "sewing_force": 1.5,
+    "target_edge_mm": 18.0,
+    "self_collision": true,
+    "velocity_cap": 5.0
+  },
+  "avatar": null
+}

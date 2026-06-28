@@ -1,0 +1,38 @@
+{
+  "_README": "Calibrated fabric presets (Phase 7). Until you run calibrate.py against a garment you own, these are reasonable starting proxies, NOT measured truth. mass = kg/m^2; stiffnesses map onto Blender's cloth solver.",
+  "cotton_twill": {
+    "mass": 0.32,
+    "tension_stiffness": 18.0,
+    "bending_stiffness": 0.8,
+    "shear_stiffness": 6.0,
+    "air_damping": 1.0
+  },
+  "denim_heavy": {
+    "mass": 0.45,
+    "tension_stiffness": 40.0,
+    "bending_stiffness": 2.5,
+    "shear_stiffness": 12.0,
+    "air_damping": 1.2
+  },
+  "linen": {
+    "mass": 0.25,
+    "tension_stiffness": 12.0,
+    "bending_stiffness": 0.4,
+    "shear_stiffness": 4.0,
+    "air_damping": 0.9
+  },
+  "ponte_knit": {
+    "mass": 0.3,
+    "tension_stiffness": 6.0,
+    "bending_stiffness": 0.2,
+    "shear_stiffness": 2.5,
+    "air_damping": 1.0
+  },
+  "wool_suiting": {
+    "mass": 0.28,
+    "tension_stiffness": 15.0,
+    "bending_stiffness": 0.6,
+    "shear_stiffness": 5.0,
+    "air_damping": 1.1
+  }
+}
